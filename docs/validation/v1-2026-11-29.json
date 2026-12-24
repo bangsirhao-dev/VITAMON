@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "xcode": "27.2",
+  "source": "Product Manager / V1 rules and latest crystal UI",
+  "portable_core_checks": 23,
+  "store_integration_checks": 8,
+  "artwork_server_tests": 9,
+  "swift_package_xctests": 23,
+  "native_simulator_builds": {
+    "native-ios": "passed",
+    "native-watch": "passed"
+  },
+  "observed_native_ui": {
+    "iPhone 18 Pro / iOS 27.2": [
+      "first launch",
+      "raster assets",
+      "five-tab navigation",
+      "Reset timer",
+      "demo completion +30 XP",
+      "hatching room"
+    ],
+    "Apple Watch Series 12 46mm / watchOS 27.2": [
+      "first launch",
+      "raster assets",
+      "demo onboarding",
+      "companion",
+      "Next Move"
+    ]
+  },
+  "observed_mac_workflows": [
+    "weekly SR+ pity hatch",
+    "companion selection reflected in shared demo panels",
+    "R duplicate fusion costs exactly 25 private stardust",
+    "art HTTP sandbox connection",
+    "proposal lock",
+    "cancel and unlock",
+    "receiver accepts and bilateral transfer"
+  ],
+  "not_verified": [
+    "signed device build",
+    "hardware HealthKit sensors and write/save",
+    "background workout recovery on hardware",
+    "real paired-device synchronization",
+    "production authentication and remote exchange",
+    "TestFlight and App Store submission"
+  ],
+  "production_exchange_enabled": false,
+  "submitted": false,
+  "published": false
+}

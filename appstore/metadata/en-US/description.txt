@@ -1,0 +1,25 @@
+Healthy habits. Living companions. Collectible creations.
+
+VITAMON pairs everyday wellbeing routines with a small world of companions. Take a walk, make time for a gentle stretch, or enjoy a quiet five-minute reset. Small moments count.
+
+FIND YOUR NEXT MOVE
+Check in with how you feel and explore Reset, Move, or Push. With your permission, VITAMON reads available Apple Health activity and sleep records to support its everyday suggestions. You can choose a different routine at any time. Historical trends appear only when enough readable records are available.
+
+GROW A LITTLE COMPANION
+Complete self-guided routines to earn companion growth and weekly hatching opportunities. Authorized activity-goal completion or a complete personal activity or recovery plan can count as one habit day. Rest and movement follow the same growth rules. Discover Lunara, Nocti, Florin, and Nimbus across twenty rarity designs. Choose an elemental preference, grow each private companion independently, and unlock level-based decorations.
+
+TAKE OFFDUTY WITH YOU
+The Apple Watch app shows your companion’s mood, derived on iPhone from available authorized health readings. Its second page displays step count, exercise minutes and recent sleep sent by your paired iPhone, with a source timestamp and clear missing-data labels. Happy and sleepy companions have different expressions and poses. Opening the pet page or returning it to the foreground plays a brief two-second greeting, subject to accessibility settings. Add a static VITAMON complication to a supported watch face and tap it to visit your companion. Custom animation on every watch-face wake is not supported.
+
+BUILD YOUR COLLECTION
+Explore five rarity tiers, published egg odds, a tenth-hatch SR-or-better guarantee, and transparent duplicate-fusion recipes. Private companions remain separate from art collections. Real-user art exchange is not available in this build. There is no blockchain minting or cash marketplace.
+
+YOUR PERSONAL SPACE
+An account is not required. Progress is stored on your devices, with companion progress and completed routines synchronized to a paired iPhone or Apple Watch. The app has no developer-operated analytics or advertising service. Health readings are not included in exported collectible artwork data.
+
+Current app interface: Simplified Chinese, with English page headings and mode names.
+Requires iOS 17 or later. The companion watch app requires watchOS 10 or later and a compatible Apple Watch. Health access is optional. Availability of health readings depends on your permissions and records.
+
+VITAMON offers general daily-habit guidance. It is not a medical device and does not provide diagnosis or treatment.
+
+Meet THUNDER, BLAZE, ORI, SPROUT and AQUA. Each core companion has baby, growing and awakened forms, independent of rarity. Preview their expressions and stages in the companion series gallery.

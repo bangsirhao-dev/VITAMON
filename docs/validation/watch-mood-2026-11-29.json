@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "scope": "User Watch mood and watch-face revision",
+  "xcode": "27.2",
+  "deployment_minimum": {
+    "iOS": "17",
+    "watchOS": "10"
+  },
+  "tests": {
+    "core_portable": 26,
+    "store_integration": 8,
+    "server_transactions": 9,
+    "business_total": 43,
+    "swift_xctest": 26,
+    "failures": 0,
+    "artwork": "All four species: transparent happy/sleepy cells, distinct poses; Widget source pixels <=64 including base poses"
+  },
+  "native_build": {
+    "scheme": "OffDuty",
+    "destination": "generic/platform=iOS Simulator",
+    "targets": [
+      "OffDuty",
+      "OffDutyWatch",
+      "OffDutyWatchWidgets"
+    ],
+    "status": "passed",
+    "signing": "Simulator ad-hoc only (CODE_SIGN_IDENTITY=-); not a distribution identity",
+    "log": ".build/watch-mood-final-build.log"
+  },
+  "native_ui_observed": {
+    "device": "Apple Watch Series 12 46mm / watchOS 27.2",
+    "modes": "Demo only; no personal health access granted",
+    "happy_page": "passed",
+    "sleepy_different_pose_and_expression": "passed",
+    "reset_move_push_removed": "passed",
+    "watch_face": "Solar Dial, lower-right accessoryCorner",
+    "complication_visible": "passed",
+    "accented_image_shading": "passed",
+    "complication_tap_opens_pet_page": "passed",
+    "app_group_projection_cache": "passed",
+    "widget_timeline_and_placeholder_archive": "success in .build/watch-mood-final-widget.log"
+  },
+  "fixed_during_verification": [
+    "Simulator builds now use ad-hoc signing so App Group entitlement is honored",
+    "Widget raster cell reduced from 192px to 64px to satisfy corner archive budget",
+    "Accented rendering preserves facial luminance instead of a solid silhouette"
+  ],
+  "animation": "Two-second bounded foreground animation implemented; unit checks cover end state and motion bounds. Does not promise watch-face wake animation.",
+  "remaining_hardware_validation": [
+    "Real iPhone HealthKit permissions and actual readings",
+    "Real paired WatchConnectivity background delivery",
+    "Always On, Reduced Motion and privacy settings on physical watches",
+    "Small-watch complication families and passcode-lock behavior"
+  ],
+  "platform_limits": [
+    "User adds a static complication to a supported face/slot",
+    "No arbitrary passcode-lock-screen overlay or guaranteed custom animation on every face wake",
+    "Timeline refresh scheduling is controlled by watchOS"
+  ],
+  "source_docs": [
+    "https://developer.apple.com/documentation/WidgetKit/Converting-A-ClockKit-App",
+    "https://developer.apple.com/documentation/widgetkit/optimizing-your-widget-for-accented-rendering-mode-and-liquid-glass"
+  ],
+  "image_generation_record": "docs/design/watch-mood-prompts.json",
+  "publication": "Draft only. No archive/upload/TestFlight/App Store submission."
+}

@@ -1,0 +1,29 @@
+DRAFT / NOT SUBMITTED. Native simulator builds pass; hardware validation remains incomplete.
+
+VITAMON V1 is a SwiftUI iPhone app with a companion watchOS app. Personal mode requires no account. Production art exchange, payments, wallet and NFT minting are not enabled.
+
+DEMO WALKTHROUGH
+On first launch, choose “先体验演示 →”. The five tabs are 今日 (Today), 伙伴 (Companion), 孵化 (Hatching), 融合 (Fusion), 图鉴 (Collection). Settings and privacy are available through the top-right sliders icon.
+1. Today: select Reset, open the routine and start it. In demo mode only, choose “演示：立即完成本次行动”. Growth belongs to the companion selected when the action began.
+2. Companion: review individual growth and game-state dimensions; log companionship or choose a growth theme.
+3. Hatching: review weekly tiers and published odds. Demo history supplies a settled previous-week egg; select a species and hatch. The current week's egg settles 48 hours after its end.
+4. Fusion: demo inventory has Lunara R duplicates and enough private stardust. Review the deterministic SR output, confirm consumption, and inspect the new instance.
+5. Collection: inspect 20 designs, individual copies and collection locks. Legacy artwork remains available at the bottom.
+
+All demo health data and historical inventory fixtures are isolated from personal progress and are not sent to a paired device. The optional loopback art sandbox exists only in the Mac development preview; it is not a production account or trading service in the native app.
+
+HEALTH AND GAME STATE
+Health access is optional. Missing readings remain unavailable. Personal activity-goal completion or a complete manual activity/recovery plan counts toward a private weekly egg; at most one day is counted per account calendar day. Excess exercise gives no additional day progress. Private rewards cannot become transferable art.
+
+The companion wellness value maps recent plan completion, rest and companionship into a game state; it is not a medical score. Missing dimensions are reweighted, and fewer than two dimensions suppresses the total. It never changes artwork value, art issuance, exchange eligibility or fusion results. Pets cannot die or lose rarity because of illness or rest.
+
+On iPhone, routines use a personal timer and do not create Health workouts. The normal Watch UI no longer starts workouts or shows Reset/Move/Push choices. Recovery/ending support remains for a workout already in progress from an earlier version. Raw readings do not leave the device for the artwork service or exports; derived plan-day facts and private inventory events may synchronize with the paired device. Local rest mappings/check-in journals are not synchronized. The pet projection contains derived mood, reason, source timestamps, species, rarity and growth stage; the Watch and its complication cache it in a protected shared App Group. A separate health-page payload now carries steps, exercise minutes, recent sleep and timestamps directly to the paired Watch. It never enters the complication shared cache or art service.
+
+WATCH MOOD / COMPLICATION
+On Watch, choose “体验心情” for demo mode. Swipe to the second page for labeled example health readings. The third page links to mood details and happy, sleepy, energetic and calm previews. For personal mode, the iPhone must first obtain optional Health authorization; no fresh permission is requested remotely. Missing or stale (24-hour) readings yield a waiting companion. On a compatible face, choose VITAMON in a corner/circular/rectangular/inline slot. This is a static snapshot; tapping opens the app, where a two-second response plays. The app cannot place an overlay on the passcode lock screen or force a custom animation at every watch-face wake. Watch demo cache is explicitly marked and never sent to the phone.
+
+COLLECTIONS
+Five core characters have five rarity designs, with three distinct body stages and three expression rows per species. Rarity editions reuse these sprites with color and visual effects. No fixed edition quantity is claimed. Private/artist inventories, stardust and pity counters are separate. Paid random eggs, cash resale and blockchain minting are absent. Current art exchange development uses a local SQLite sandbox only; real identity and production hosting are still unconfigured.
+
+LANGUAGE / VALIDATION
+Interface: Simplified Chinese with English page headings and mode names. Do not claim full English localization. Both native simulator targets build using Xcode 27.2. No signed archive, TestFlight validation, finalized store screenshots or review submission has been completed. Final contacts, policy/support URLs, privacy answers and review access must be verified before this draft is used.

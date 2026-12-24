@@ -1,0 +1,33 @@
+.build/
+.swiftpm/
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+Preview/output/
+appstore/release-config.local.json
+appstore/build/
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+__pycache__/
+*.pyc
+server/*.sqlite3*
+
+# Local secrets and signing material
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.pfx
+*.cer
+
+# Private conversation exports and device installation records
+docs/design/pm-v1-source.json
+docs/design/vitamon-chatgpt-source.json
+docs/validation/physical-device-*.json

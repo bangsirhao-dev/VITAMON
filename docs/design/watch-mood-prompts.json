@@ -1,0 +1,26 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "layout": "2x2: Lunara, Nocti, Florin, Nimbus; cropped at rendering time using ImageIO/CGImage",
+  "assets": [
+    {
+      "key": "mood-happy-atlas",
+      "prompt": "Use case: stylized-concept. Asset type: production transparent 2-by-2 sprite atlas for the OffDuty Apple Watch companion. Input images are identity references, in order Lunara, Nocti, Florin, Nimbus. Preserve each original character's identity, proportions, pearlescent lilac materials, crystal/translucent wings, signature features, premium 3D rendering. Create exactly FOUR full-body cutouts in a square equal 2x2 grid: top left Lunara rabbit fairy; top right Nocti dark purple star-eyed bunny; bottom left Florin crystal flower creature; bottom right Nimbus fluffy cloud creature. Each character must fit wholly inside its own quadrant with 12% clear padding on every side of that quadrant, centered; no overlap across cell boundaries. Equal cell sizes, no grid lines, no text, no accessories added, no pedestal, no background, genuine transparent alpha. Entire ears, wings, feet visible. All four characters are HAPPY and playful: visibly joyful smiling faces, cheek blush, eyes sparkling or curved upward into happy crescents, lifted head and buoyant upright pose, little paws lifted in delight. Nocti's gold star eyes tilt playfully; Nimbus is awake with happy crescent eyes rather than its default sleeping face. Make the emotional expressions clearly readable at watch-complication size.",
+      "path": "Shared/Resources/Characters/mood-happy-atlas.png",
+      "absolute_path": "/Users/bryanba/Documents/ChatGPT/OffDuty/Shared/Resources/Characters/mood-happy-atlas.png"
+    },
+    {
+      "key": "mood-sleepy-atlas",
+      "prompt": "Use case: stylized-concept. Asset type: production transparent 2-by-2 sprite atlas for the OffDuty Apple Watch companion. Input images are identity references, in order Lunara, Nocti, Florin, Nimbus. Preserve each original character's identity, proportions, pearlescent lilac materials, crystal/translucent wings, signature features, premium 3D rendering. Create exactly FOUR full-body cutouts in a square equal 2x2 grid: top left Lunara rabbit fairy; top right Nocti dark purple star-eyed bunny; bottom left Florin crystal flower creature; bottom right Nimbus fluffy cloud creature. Each character must fit wholly inside its own quadrant with 12% clear padding on every side of that quadrant, centered; no overlap across cell boundaries. Equal cell sizes, no grid lines, no text, no accessories added, no pedestal, no background, genuine transparent alpha. Entire ears, wings, feet visible. All four characters are SLEEPY: closed gently drooping eyelids, tiny soft yawning or relaxed mouth, lowered heads and tucked paws, relaxed rounded curled-up silhouette. Lunara's long ears lean down softly, Nocti has tiny gold crescent closed eyes in place of open star eyes, Florin's crystal petals tilt back, Nimbus is peacefully dozing. Cozy, comfortable, healthy rest; no sadness, tears, illness or distress. Facial expressions and resting poses must clearly differ from the reference upright poses.",
+      "path": "Shared/Resources/Characters/mood-sleepy-atlas.png",
+      "absolute_path": "/Users/bryanba/Documents/ChatGPT/OffDuty/Shared/Resources/Characters/mood-sleepy-atlas.png"
+    }
+  ],
+  "sleepy_alpha_edit_prompt": "Use case: background-extraction. Edit target: the attached four-character sleepy OffDuty 2x2 atlas. Remove the ENTIRE white/gray studio backdrop and ALL floor/background shadows, making every pixel outside the four character silhouettes actually transparent. Keep all four characters exactly where they are in their equal quadrants, same original sleepy poses, closed eyelids, ears, wings, body, colors, dimensions and cell layout; do not move or rescale them. Preserve soft translucent wings and pearlescent highlights without white matte edges. Output genuine RGBA alpha, not a white background or checkerboard baked into RGB. No text, no borders, no new objects. This is a production cutout atlas to be rendered directly on pure black watch screens.",
+  "source_references": [
+    "pet-lunara.png",
+    "pet-nocti.png",
+    "pet-florin.png",
+    "pet-nimbus.png"
+  ]
+}

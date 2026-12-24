@@ -1,0 +1,37 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "docs/design/reference-ui.png",
+  "transparent_background": true,
+  "prompts": [
+    {
+      "key": "lunara",
+      "path": "Shared/Resources/Characters/pet-lunara.png",
+      "prompt": "Use case: stylized-concept. Asset type: production mobile-game character cutout for a native SwiftUI app. Input image is a STYLE AND CHARACTER REFERENCE ONLY; do not reproduce the poster, UI, devices, text, logo or layout. Primary request: create a single isolated full-body character LUNARA, the pearlescent pale lilac rabbit/fox fairy from the large hero and collectible card in the reference. Two tall translucent opal ears, very large glossy purple eyes, tiny smiling mouth, round soft pearl body, small paws, transparent crystalline butterfly-like wings, delicate four-point forehead star. Sitting in a gentle three-quarter front view. Match the reference's premium cinematic 3D designer-collectible rendering, pearlescent opal materials, soft violet rim light, beautiful specular highlights, gentle subsurface scattering, polished cute proportions. Composition: one character centered, entire ears/wings/feet visible, character fills about 80% of a square canvas, generous clear padding. Background: genuinely transparent alpha, no backdrop or floor, no display pedestal, no ground shadow, no text or watermark. Keep the full silhouette and semitransparent wings intact.",
+      "absolute_path": "/Users/bryanba/Documents/ChatGPT/OffDuty/Shared/Resources/Characters/pet-lunara.png"
+    },
+    {
+      "key": "nocti",
+      "path": "Shared/Resources/Characters/pet-nocti.png",
+      "prompt": "Use case: stylized-concept. Asset type: production mobile-game character cutout for a native SwiftUI app. Input image is a STYLE AND CHARACTER REFERENCE ONLY; do not reproduce the poster, UI, devices, text, logo or layout. Primary request: create a single isolated full-body character NOCTI, the tiny midnight-purple almost-black round bunny creature with luminous gold four-point star eyes and gold-violet floating halo in the reference. Two short upright rounded ears, cute little feet, glossy soft obsidian-vinyl body, magical lilac glow. Gentle three-quarter front view. Match the reference's premium cinematic 3D designer-collectible rendering, pearlescent opal materials, soft violet rim light, beautiful specular highlights, gentle subsurface scattering, polished cute proportions. Composition: one character centered, entire ears/wings/feet visible, character fills about 80% of a square canvas, generous clear padding. Background: genuinely transparent alpha, no backdrop or floor, no display pedestal, no ground shadow, no text or watermark. Keep the full silhouette and semitransparent wings intact.",
+      "absolute_path": "/Users/bryanba/Documents/ChatGPT/OffDuty/Shared/Resources/Characters/pet-nocti.png"
+    },
+    {
+      "key": "florin",
+      "path": "Shared/Resources/Characters/pet-florin.png",
+      "prompt": "Use case: stylized-concept. Asset type: production mobile-game character cutout for a native SwiftUI app. Input image is a STYLE AND CHARACTER REFERENCE ONLY; do not reproduce the poster, UI, devices, text, logo or layout. Primary request: create a single isolated full-body character FLORIN, the small smiling pastel lavender flower/crystal hedgehog creature in the reference. Round pearlescent face and body encircled by large translucent amethyst crystal flower petals, closed happy eyes, little paws, opal pink and purple facets. Sitting in a gentle three-quarter front view. Match the reference's premium cinematic 3D designer-collectible rendering, pearlescent opal materials, soft violet rim light, beautiful specular highlights, gentle subsurface scattering, polished cute proportions. Composition: one character centered, entire ears/wings/feet visible, character fills about 80% of a square canvas, generous clear padding. Background: genuinely transparent alpha, no backdrop or floor, no display pedestal, no ground shadow, no text or watermark. Keep the full silhouette and semitransparent wings intact.",
+      "absolute_path": "/Users/bryanba/Documents/ChatGPT/OffDuty/Shared/Resources/Characters/pet-florin.png"
+    },
+    {
+      "key": "nimbus",
+      "path": "Shared/Resources/Characters/pet-nimbus.png",
+      "prompt": "Use case: stylized-concept. Asset type: production mobile-game character cutout for a native SwiftUI app. Input image is a STYLE AND CHARACTER REFERENCE ONLY; do not reproduce the poster, UI, devices, text, logo or layout. Primary request: create a single isolated full-body character NIMBUS, the puffy sleeping pale lavender cloud sheep-like creature in the reference. Tiny sleepy closed eyes, softly smiling mouth, round pearlescent cloud curls, small ear and feet, opalescent lavender highlights, adorable compact silhouette. Gentle three-quarter front view. Match the reference's premium cinematic 3D designer-collectible rendering, pearlescent opal materials, soft violet rim light, beautiful specular highlights, gentle subsurface scattering, polished cute proportions. Composition: one character centered, entire ears/wings/feet visible, character fills about 80% of a square canvas, generous clear padding. Background: genuinely transparent alpha, no backdrop or floor, no display pedestal, no ground shadow, no text or watermark. Keep the full silhouette and semitransparent wings intact.",
+      "absolute_path": "/Users/bryanba/Documents/ChatGPT/OffDuty/Shared/Resources/Characters/pet-nimbus.png"
+    },
+    {
+      "key": "incubation-chamber",
+      "path": "Shared/Resources/Characters/incubation-chamber.png",
+      "prompt": "Use case: product-mockup. Asset type: production mobile game incubation chamber cutout. Reference image: style and subject reference only. Create one beautifully rendered transparent glass incubation dome containing ONE luminous opalescent lavender EGG, matching the Companion phone screen in the reference. The egg has delicate fine cracks and a large glowing four-point violet star centered on its shell, pearly cream-lilac material with faceted crystal sheen. The sealed capsule is a tall clear rounded glass bell with rich purple refractions, curved highlights and delicate lavender reflections. A small thin horizontal violet ring glows at the top INSIDE the dome. The bottom is a thick cylindrical polished purple-metal pedestal with a bright circular neon-lavender rim and five small glowing indicator dots (no lettering). The entire object is visible in a straight-on front view with slight top visibility of the pedestal, full dome and base in frame, centered on a square canvas with 12% padding, polished cinematic premium 3D product render. Actual transparent alpha background; no backdrop, no floor, no extra pets, no UI, no text, no logo, no watermark. Do not reproduce the reference poster. Keep the background fully transparent outside the object and preserve the semitransparent glass.",
+      "absolute_path": "/Users/bryanba/Documents/ChatGPT/OffDuty/Shared/Resources/Characters/incubation-chamber.png"
+    }
+  ]
+}

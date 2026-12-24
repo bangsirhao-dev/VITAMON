@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-29",
+  "brand": "VITAMON｜维他萌",
+  "source": {
+    "chatgpt_title": "OffDuty",
+    "chatgpt_thread_id": "6af9ba63-6b98-83ea-ad85-5f6aac9353bf",
+    "snapshot": "docs/design/vitamon-chatgpt-source.json",
+    "pet_spec": "User supplied five-element reference; latest ChatGPT brand adoption"
+  },
+  "pets": {
+    "core": [
+      "THUNDER",
+      "BLAZE",
+      "ORI",
+      "SPROUT",
+      "AQUA"
+    ],
+    "growth": [
+      "baby Lv.1",
+      "growing Lv.5",
+      "awakened Lv.20"
+    ],
+    "art_moods": [
+      "calm",
+      "happy",
+      "sleepy"
+    ],
+    "new_sprite_cells": 45,
+    "core_rarity_designs": 25,
+    "legacy_species_retained": [
+      "nimo",
+      "velo",
+      "mori",
+      "nimbus"
+    ]
+  },
+  "health_page": {
+    "page": 2,
+    "fields": [
+      "steps",
+      "exerciseMinutes",
+      "sleepHours"
+    ],
+    "source": "Authorized iPhone HealthKit through separate paired WatchConnectivity summary",
+    "missing": "Dash; zero remains a valid reading",
+    "stale": "Historical label after 24h; pet mood returns to waiting",
+    "storage": "System may cache WatchConnectivity messages. The app excludes this summary from artwork and App Group."
+  },
+  "tests": {
+    "core": 30,
+    "store": 8,
+    "server": 10,
+    "business_total": 48,
+    "swift_xctest": 30,
+    "failures": 0,
+    "sprite_checks": "All old/new species; all 45 new cells; transparent corners and <=64px widget source budget",
+    "native_icon_slots": 25,
+    "icons": "Correct dimensions; RGB PNG without alpha"
+  },
+  "builds": {
+    "xcode": "27.2",
+    "iOS_simulator": "passed",
+    "watchOS_simulator": "passed",
+    "targets": [
+      "OffDuty",
+      "OffDutyWatch",
+      "OffDutyWatchWidgets"
+    ],
+    "signing": "Simulator ad-hoc only"
+  },
+  "native_ui_observed": [
+    "iPhone desktop icon and VITAMON label",
+    "iPhone startup after stable demo timestamp and redundant-rest-write fix",
+    "Five species selectors in gallery",
+    "ORI growing/calm and awakened/sleepy",
+    "BLAZE awakened/sleepy; SPROUT selection",
+    "Watch ORI baby happy page",
+    "Watch page 2 simultaneously shows 4826 steps, 18 activity minutes and 7.2 sleep hours with DEMO label"
+  ],
+  "complication_cache_keys": [
+    "generatedAt",
+    "growthStage",
+    "healthUpdatedAt",
+    "isDemo",
+    "mood",
+    "rarity",
+    "reason",
+    "schemaVersion",
+    "species"
+  ],
+  "remaining": [
+    "Physical-device HealthKit permissions and actual readings",
+    "Real paired WatchConnectivity background delivery",
+    "Small devices, accessibility and Always On",
+    "Production signing, TestFlight and App Store submission"
+  ],
+  "art_generation": {
+    "mode": "built-in image_gen",
+    "prompts_and_absolute_paths": "docs/design/vitamon-prompts.json"
+  },
+  "logs": [
+    ".build/vitamon-checks.log",
+    ".build/vitamon-swift-test.log",
+    ".build/vitamon-native-build.log",
+    ".build/vitamon-render.log"
+  ],
+  "publication": "Draft only; no upload or submission."
+}

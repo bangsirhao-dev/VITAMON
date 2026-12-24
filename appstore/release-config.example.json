@@ -1,0 +1,29 @@
+{
+  "status": "not_submitted",
+  "territories": [
+    "USA"
+  ],
+  "price_plan": "FREE_DRAFT",
+  "app_name": "VITAMON",
+  "metadata_locale": "en-US",
+  "current_interface": "Simplified Chinese with English page headings and mode names",
+  "bundle_id": "com.offduty.companion",
+  "watch_bundle_id": "com.offduty.companion.watchkitapp",
+  "team_id": null,
+  "publisher_legal_name": null,
+  "support_email": null,
+  "privacy_policy_url": null,
+  "support_url": null,
+  "review_contact_name": null,
+  "review_contact_email": null,
+  "review_contact_phone": null,
+  "apple_developer_membership_active": false,
+  "app_store_connect_access_verified": false,
+  "bundle_ids_registered": false,
+  "on_device_validation_completed": false,
+  "content_rights_confirmed_by_publisher": false,
+  "privacy_answers_confirmed_by_publisher": false,
+  "age_rating_questionnaire_completed": false,
+  "screenshots_from_native_ios_and_watchos": false,
+  "notes": "Template only. No developer membership, publisher identity, URLs, build, or App Store Connect app record has been verified. No payment or submission has been made."
+}

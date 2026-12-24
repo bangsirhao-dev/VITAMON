@@ -1,0 +1,176 @@
+{
+  "checked_at_utc": "2026-11-29T07:38:57.838284+00:00",
+  "status": "blocked",
+  "phase": "submission",
+  "submitted": false,
+  "published": false,
+  "target_territories": [
+    "USA"
+  ],
+  "blocking_count": 19,
+  "checks": [
+    {
+      "key": "developer_membership",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Requires an active Apple Developer Program membership; currently reported inactive by the user."
+    },
+    {
+      "key": "developer_team",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "A real 10-character Apple Developer Team ID is required."
+    },
+    {
+      "key": "xcode_26_or_later",
+      "passed": true,
+      "severity": "blocker",
+      "detail": "App Store uploads require Xcode 26+ and the iOS/watchOS 26+ SDKs as of 2026-04-28."
+    },
+    {
+      "key": "iphoneos_sdk_26_or_later",
+      "passed": true,
+      "severity": "blocker",
+      "detail": "A release iphoneos SDK version 26 or later must be installed."
+    },
+    {
+      "key": "watchos_sdk_26_or_later",
+      "passed": true,
+      "severity": "blocker",
+      "detail": "A release watchos SDK version 26 or later must be installed."
+    },
+    {
+      "key": "signing_identity",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "No valid signing identity was found on this machine."
+    },
+    {
+      "key": "privacy_policy_url",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "A real public HTTPS URL is required. Placeholder and local URLs are rejected."
+    },
+    {
+      "key": "support_url",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "A real public HTTPS URL is required. Placeholder and local URLs are rejected."
+    },
+    {
+      "key": "en_us_metadata_lengths",
+      "passed": true,
+      "severity": "blocker",
+      "detail": "Store text is present and within field limits; name availability is not verified."
+    },
+    {
+      "key": "us_territory_plan",
+      "passed": true,
+      "severity": "blocker",
+      "detail": "The local release plan targets the United States only; no remote availability has been changed."
+    },
+    {
+      "key": "native_project_resources",
+      "passed": true,
+      "severity": "blocker",
+      "detail": "Native targets, companion embedding, entitlements, privacy manifest and bundled art are checked."
+    },
+    {
+      "key": "app_store_connect_access_verified",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Publisher/account/device prerequisite still needs verification: app_store_connect_access_verified."
+    },
+    {
+      "key": "bundle_ids_registered",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Publisher/account/device prerequisite still needs verification: bundle_ids_registered."
+    },
+    {
+      "key": "on_device_validation_completed",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Publisher/account/device prerequisite still needs verification: on_device_validation_completed."
+    },
+    {
+      "key": "content_rights_confirmed_by_publisher",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Publisher/account/device prerequisite still needs verification: content_rights_confirmed_by_publisher."
+    },
+    {
+      "key": "privacy_answers_confirmed_by_publisher",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Publisher/account/device prerequisite still needs verification: privacy_answers_confirmed_by_publisher."
+    },
+    {
+      "key": "age_rating_questionnaire_completed",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Publisher/account/device prerequisite still needs verification: age_rating_questionnaire_completed."
+    },
+    {
+      "key": "screenshots_from_native_ios_and_watchos",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Publisher/account/device prerequisite still needs verification: screenshots_from_native_ios_and_watchos."
+    },
+    {
+      "key": "publisher_legal_name",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Required publisher or review-contact detail is missing. Values are not written to this report."
+    },
+    {
+      "key": "support_email",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Required publisher or review-contact detail is missing. Values are not written to this report."
+    },
+    {
+      "key": "review_contact_name",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Required publisher or review-contact detail is missing. Values are not written to this report."
+    },
+    {
+      "key": "review_contact_email",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Required publisher or review-contact detail is missing. Values are not written to this report."
+    },
+    {
+      "key": "review_contact_phone",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Required publisher or review-contact detail is missing. Values are not written to this report."
+    },
+    {
+      "key": "native_store_screenshots",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "Mac-rendered previews in docs/previews are not marked as native App Store screenshots."
+    },
+    {
+      "key": "processed_app_store_build",
+      "passed": false,
+      "severity": "blocker",
+      "detail": "No signed build has been uploaded to and processed by App Store Connect."
+    }
+  ],
+  "prepared_materials": [
+    "en-US store-copy draft",
+    "App Review notes draft",
+    "privacy answers draft",
+    "public-page templates",
+    "archive/export script"
+  ],
+  "official_references": [
+    "https://developer.apple.com/news/upcoming-requirements/?id=04282026a",
+    "https://developer.apple.com/cn/programs/enroll/",
+    "https://developer.apple.com/app-store/app-privacy-details/",
+    "https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/manage-availability-for-your-app-on-the-app-store/"
+  ]
+}

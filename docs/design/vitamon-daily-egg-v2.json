@@ -1,0 +1,142 @@
+{
+  "status": "proposal_only_not_in_native_apps",
+  "date": "2026-11-29",
+  "brand": "VITAMON",
+  "version": "daily-egg-v2",
+  "entry_gift": {
+    "pet": "one player-selected N starter, baby form",
+    "egg": "one ordinary Lv.1 egg",
+    "gift_egg_counts_toward_milestones": true
+  },
+  "inventory": {
+    "max_eggs": 1,
+    "includes_guarantee_egg": true,
+    "pet_inventory_unlimited_for_this_proposal": true
+  },
+  "daily": {
+    "active_minutes": 15,
+    "grants_per_account_calendar_day": 1,
+    "if_empty": "create Lv.1 ordinary egg",
+    "if_ordinary_below_5": "upgrade existing egg by exactly one level",
+    "if_level_5_or_guarantee": "retain today unclaimed eligibility; hatch first, then claim before day end",
+    "same_day_multiple_claims": false,
+    "unclaimed_rollover": false,
+    "health_data": "Apple Health or clearly labeled self-timed activity; deduplicate overlapping minutes",
+    "excess_minutes": "do not create additional egg grants"
+  },
+  "rarities": [
+    {
+      "code": "N",
+      "name": "初见",
+      "color": "blue",
+      "appearance_proposal": "native species colors and a quiet blue rarity badge"
+    },
+    {
+      "code": "R",
+      "name": "稀有",
+      "color": "purple",
+      "appearance_proposal": "subtle luminous markings and purple aura"
+    },
+    {
+      "code": "SR",
+      "name": "史诗",
+      "color": "pink",
+      "appearance_proposal": "crystal or floral accents unique to each species"
+    },
+    {
+      "code": "SSR",
+      "name": "隐秘",
+      "color": "red",
+      "appearance_proposal": "exclusive alternate palette and species crest"
+    },
+    {
+      "code": "UR",
+      "name": "典藏",
+      "color": "gold",
+      "appearance_proposal": "exclusive silhouette details and a short entrance animation"
+    }
+  ],
+  "odds_percent_by_level": {
+    "1": [
+      79.92,
+      15.98,
+      3.2,
+      0.64,
+      0.26
+    ],
+    "2": [
+      70,
+      22,
+      6,
+      1.5,
+      0.5
+    ],
+    "3": [
+      58,
+      28,
+      10,
+      3,
+      1
+    ],
+    "4": [
+      43,
+      33,
+      16,
+      6,
+      2
+    ],
+    "5": [
+      28,
+      36,
+      23,
+      10,
+      3
+    ]
+  },
+  "rarity_rules": {
+    "hatch_form": "baby regardless of rarity",
+    "species": "five core species equally likely within each rarity; starter selection is separate",
+    "rarity_fixed": true,
+    "rarity_changes_combat_stats": false,
+    "appearance_status": "design direction only; prototype reuses existing character art",
+    "gold_value_financial": "none proposed; private companion inventory"
+  },
+  "milestones": {
+    "mode": "independent cumulative tracks, not a loss streak",
+    "level_1": 60,
+    "level_5": 8,
+    "levels_2_3_4": "no contribution in the strict first-version rule",
+    "random_red_or_gold": "do not reset counters",
+    "on_trigger": "consume ordinary egg first, put one SSR guarantee egg into the freed slot, reset only triggered track",
+    "guarantee_odds_percent": [
+      0,
+      0,
+      0,
+      100,
+      0
+    ],
+    "guarantee_level": "none, cannot upgrade",
+    "guarantee_hatch_counts_toward_tracks": false,
+    "guarantee_cost": "free",
+    "mixed_tracks": "retained independently, no conversion points in this proposal"
+  },
+  "effective_days": {
+    "first_8_level_5": 39,
+    "later_8_level_5": 40,
+    "first_60_level_1": 59,
+    "later_60_level_1": 60,
+    "assumption": "entry gift counts; hatch whenever ready; no skipped eligible days"
+  },
+  "migration_proposal": {
+    "weekly_egg": "replace weekly E1-E4 issuance with daily single-egg mechanism; weekly summary may remain",
+    "existing_private_pets": "retain species, rarity and growth",
+    "existing_eggs": "convert highest old egg to one current egg, resolve additional historical entitlements as non-egg compensation before rollout; requires migration review",
+    "art_inventory": "separate and unchanged"
+  },
+  "ui": [
+    "Today starter plus egg and 15-minute activity",
+    "One-slot egg chamber and published odds",
+    "Independent SSR promise tracks and guaranteed-egg result",
+    "Watch glance for daily activity and egg state; hatch on iPhone"
+  ]
+}

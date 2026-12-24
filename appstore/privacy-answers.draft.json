@@ -1,0 +1,17 @@
+{
+  "status": "draft_not_submitted",
+  "app_version_scope": "V1 development: local private companions plus a loopback-only art inventory sandbox. Production account/hosting choices remain unconfigured; no submission.",
+  "privacy_policy_url": null,
+  "tracking": false,
+  "developer_operated_backend": "Development sandbox only on 127.0.0.1; not enabled for personal mode or deployed for real users.",
+  "advertising_or_analytics_sdk": false,
+  "health_measurements": "iPhone reads authorized steps, exercise minutes and recent sleep. These three readings and source timestamps are transmitted to the paired Watch health page using WatchConnectivity; the system may cache queued/application-context data. Raw readings do not enter the art service, artwork exports or complication shared cache. Local daily rest mappings stay on this device. Legacy workout recovery retains separate authorization.",
+  "local_progress": "Private companion instances, per-pet growth, selected plan completions, hatch and fusion ledger, and local care journal.",
+  "paired_device_transfer": "Private routine events, completed-plan-day facts, companion/collection ledger, derived mood/species/rarity/growth stage, plus a separate Watch health-page summary of steps, exercise minutes and sleep with timestamps. No heart rate, sleep segments, baseline history or care journal. Watch/complication App Group stores only the pet projection.",
+  "developer_access": "Personal mode has no production remote backend. The opt-in Mac demo sends only sandbox art account, inventory, collection interaction and exchange requests to the local service.",
+  "artwork_export": "User-initiated share of fixed artwork metadata; health data and routine history are excluded.",
+  "proposed_app_privacy_answer": "REASSESS before submission. The prior Data Not Collected suggestion is withdrawn pending production authentication, art hosting, logging, account deletion and final signed-build data-flow review.",
+  "confirmed_by_publisher": false,
+  "source": "https://developer.apple.com/app-store/app-privacy-details/",
+  "sandbox_data": "Two fake accounts and art instance/ownership, art interaction days, art hatch/fusion/transfer events. No private health or companion histories accepted."
+}
